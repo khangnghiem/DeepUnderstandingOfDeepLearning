@@ -8,7 +8,7 @@ See https://www.udemy.com/course/deeplearning_x/?couponCode=202502 for more deta
 
 ## Environment Setup & Interactive Visualizations (Plotly v6)
 
-This repository uses [`uv`](https://docs.astral.sh/uv/) for dependency management (`pyproject.toml` + `uv.lock`) and includes interactive **Plotly v6** (`plotly>=6.0.0,<7.0.0`, `anywidget`) companion visualizations alongside every original Matplotlib/Seaborn plot:
+This repository targets **Python 3.13** (`>=3.13,<3.14`), uses [`uv`](https://docs.astral.sh/uv/) for dependency management (`pyproject.toml` + `uv.lock`, with AMD ROCm 10.2.0 PyTorch wheels on Windows), and includes interactive **Plotly v6** (`plotly>=6.0.0,<7.0.0`, `anywidget`) companion visualizations alongside every original Matplotlib/Seaborn plot:
 
 - **Setup:**
   ```bash
