@@ -3,7 +3,7 @@ name = "deep-understanding-of-deep-learning"
 version = "0.1.0"
 description = "Python code and notebooks for A Deep Understanding of Deep Learning"
 readme = "README.md"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "torch[device-gfx1201]==2.15.0+rocm10.2.0; sys_platform == 'win32'",
     "torchvision[device-gfx1201]==0.29.2+rocm10.2.0; sys_platform == 'win32'",
@@ -11,7 +11,7 @@ dependencies = [
     "torch>=2.2.2; sys_platform != 'win32'",
     "torchvision>=0.17.2; sys_platform != 'win32'",
     "torchsummary>=1.5.1",
-    "numpy>=1.24.0,<2.0.0",
+    "numpy>=2.1.0",
     "scipy>=1.11.0",
     "pandas>=2.1.0",
     "scikit-learn>=1.4.0",
